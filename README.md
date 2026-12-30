@@ -40,7 +40,7 @@ $env:LBH_WITH_DESKTOP = '1'; irm https://raw.githubusercontent.com/braces157/las
 
 ## Full Desktop Stack
 1. **Window Manager:** [MotionWM](https://github.com/braces157/MotionWM/releases/latest)
-2. **Bar & Dashboard:** [Caelestia Win](https://github.com/braces157/caelestia-win/releases/latest)
+2. **Bar & Dashboard:** [Caelestia Win](https://github.com/braces157/caelestia-win/releases/latest) *(if Windows says `VCRUNTIME140.dll was not found` on a fresh PC, run `winget install Microsoft.VCRedist.2015+.x64`)*
 3. **Terminal & CLI Tools:** this repo (`last-bus-home`)
 4. **Spotify Skin (optional):** [spicetify-caelestia](https://github.com/braces157/spicetify-caelestia)
 
