@@ -231,18 +231,26 @@ public static class LbhFontApi {
             $configRoot = Join-Path $tempRoot 'last-bus-home-main\config'
         }
 
-        # 2. Install CLI tools via winget
+        # 2. Install CLI tools
         if (-not $SkipApps) {
             Write-Step "Installing CLI tools..."
             [void](Install-WingetPackage -Id 'Microsoft.PowerShell' -CommandName 'pwsh')
-            $starshipOk = Install-WingetPackage -Id 'Starship.Starship' -CommandName 'starship'
-            if (-not $starshipOk -and -not (Get-Command starship -CommandType Application -ErrorAction SilentlyContinue)) {
-                [void](Install-StarshipPortable)
+            if (-not (Get-Command starship -CommandType Application -ErrorAction SilentlyContinue)) {
+                $isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
+                if ($isAdmin) {
+                    $starshipOk = Install-WingetPackage -Id 'Starship.Starship' -CommandName 'starship'
+                    if (-not $starshipOk) { [void](Install-StarshipPortable) }
+                } else {
+                    # Official portable Starship binary avoids an unnecessary UAC prompt in normal PowerShell
+                    [void](Install-StarshipPortable)
+                }
+            } else {
+                Write-Host "    [ok] starship already installed" -ForegroundColor DarkGray
             }
             if (-not $CoreOnly) {
-                [void](Install-WingetPackage -Id 'karlstav.cava' -CommandName 'cava')
                 [void](Install-WingetPackage -Id 'sxyazi.yazi' -CommandName 'yazi')
                 [void](Install-WingetPackage -Id 'JesseDuffield.lazygit' -CommandName 'lazygit')
+                [void](Install-WingetPackage -Id 'karlstav.cava' -CommandName 'cava')
             }
         }
 
