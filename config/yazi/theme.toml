@@ -1,0 +1,39 @@
+# Last Bus Home
+[mgr]
+cwd = { fg = "#8fc4ff", bold = true }
+marker_selected = { fg = "#ffd69a", bg = "#ffd69a" }
+border_style = { fg = "#34496b" }
+border_symbol = "│"
+
+[tabs]
+active = { fg = "#0a1220", bg = "#8fc4ff", bold = true }
+inactive = { fg = "#8fc4ff", bg = "#182740" }
+
+[mode]
+normal_main = { fg = "#0a1220", bg = "#8fc4ff", bold = true }
+normal_alt = { fg = "#8fc4ff", bg = "#182740" }
+
+[status]
+overall = { fg = "#dbe7f8" }
+progress_label = { fg = "#dbe7f8", bold = true }
+perm_type = { fg = "#8fc4ff" }
+perm_read = { fg = "#ffd99b" }
+perm_write = { fg = "#ff9fb4" }
+perm_exec = { fg = "#ffd69a" }
+perm_sep = { fg = "#34496b" }
+
+[filetype]
+rules = [
+  { mime = "image/*", fg = "#ff9fb4" },
+  { mime = "{audio,video}/*", fg = "#ffd99b" },
+  { url = "*/", fg = "#8fc4ff", bold = true },
+  { url = "*", fg = "#dbe7f8" },
+]
+
+[icon]
+prepend_conds = [ { if = "dir", text = "󰉋", fg = "#8fc4ff" } ]
+prepend_exts = [
+  { name = "jpg", text = "", fg = "#ff9fb4" },
+  { name = "png", text = "", fg = "#ff9fb4" },
+  { name = "mp3", text = "", fg = "#ffd99b" },
+]

@@ -1,0 +1,90 @@
+# Last Bus Home — Caelestia Win Configuration (TOML)
+
+[appearance]
+profile_name = "__USERNAME__"
+theme = "caelestia"
+dynamic_wallpaper = true
+pinned_seed = "#4f8fe0"
+blur_sigma_dp = 0.0
+surface_opacity = 0.92
+layer_opacity = 0.36
+border_thickness_dp = 5.0
+border_rounding_dp = 5.0
+border_smoothing_dp = 20.0
+panel_rounding_dp = 14.0
+
+[bar]
+style = "island"
+position = "left"
+width_dp = 42.0
+compact_width_dp = 46.0
+logo_style = "blackhole"
+logo_color = "gold"
+workspace_style = "dots"
+workspace_anim = "bouncy"
+workspace_trail = true
+workspace_max_icons = 4
+clock_pill = true
+clock_show_icon = true
+clock_24h = true
+clock_show_seconds = false
+show_date = true
+show_battery_pct = true
+show_signal_bars = true
+pill_gap_dp = 4.0
+viz_style = "cava"
+viz_color = "mono"
+viz_reactivity = "calm"
+modules = [
+    "logo",
+    "workspaces",
+    "media",
+    "spacer",
+    "clock",
+    "weather",
+    "spacer",
+    "sysmon",
+    "tray",
+    "notifications",
+    "status_icons",
+    "power",
+]
+compact_modules = [
+    "workspaces",
+    "spacer",
+    "clock",
+    "power",
+]
+status_icons = [
+    "lock_status",
+    "audio",
+    "microphone",
+    "network",
+    "bluetooth",
+    "battery",
+]
+
+[interaction]
+hover_popouts = true
+hover_dashboard = false
+hover_close_delay_ms = 280
+hide_on_fullscreen = true
+
+[hotkeys]
+dashboard = "Alt+Shift+D"
+session = "Alt+Shift+P"
+notifications = "Alt+Shift+N"
+
+[weather]
+enabled = true
+provider = "open_meteo"
+auto_location = true
+unit = "celsius"
+refresh_minutes = 30
+
+[glazewm]
+ws_url = "ws://127.0.0.1:6123"
+outer_gap_compensation_dp = 0.0
+
+[media]
+lyrics = true

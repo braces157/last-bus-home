@@ -1,0 +1,77 @@
+# Last Bus Home — MotionWM Configuration (TOML)
+# Reload live with Alt+Shift+O. Stop tiling anytime with Alt+Shift+Q.
+
+[layout]
+style = "niri"
+scrolling_direction = "right"
+default_mode = "equal_columns"
+local_workspaces_per_monitor = 4
+persistent_empty_workspaces = true
+focus_follows_cursor = false
+
+[gaps]
+inner_logical_px = 12
+outer_logical_px = 8
+
+[appearance]
+borders_enabled = true
+border_width = 0
+unfocused_border_enabled = false
+focused_border_hex = "#8fc4ff"
+unfocused_border_hex = "#2f3c55"
+focused_opacity = 99
+unfocused_opacity = 93
+rounded_corners = true
+hide_taskbar = true
+hide_title_bars = false
+stack_bar_height = 20
+stack_bar_rounded = true
+
+[motion]
+enabled = true
+renderer = "hybrid"
+compositor_slides = true
+gpu_surface_cache = true
+workspace_easing = "hyprland"
+window_easing = "balanced"
+workspace_switch_ms = 165
+move_and_follow_ms = 145
+monitor_transfer_ms = 220
+open_ms = 170
+small_adjustment_ms = 75
+reflow_or_swap_ms = 180
+swap_ms = 165
+
+[input]
+route_launcher_to_cursor_monitor = true
+resize_step_percent = 2
+
+[bar_compat]
+enabled = true
+bind_addr = "127.0.0.1:6123"
+trusted_clients = [
+    'C:\Apps\caelestia-win\caelestia-shell.exe',
+]
+
+[[rules]]
+name = "float-task-manager"
+process_equals = "Taskmgr"
+action = "float"
+centered = true
+topmost = true
+
+[[rules]]
+name = "ignore-snipping-overlay"
+process_equals = "ScreenClippingHost"
+action = "ignore"
+
+[[rules]]
+name = "ignore-windows-lock-screen"
+process_equals = "LockApp"
+action = "ignore"
+
+[niri.bindings]
+"Win+Shift+F" = "column --fill"
+"Win+Alt+F" = "unbind"
+"Win+Shift+W" = "column --width next"
+"Win+Alt+W" = "unbind"

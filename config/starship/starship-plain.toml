@@ -1,0 +1,171 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+palette = "last_bus_home"
+
+format = """
+[╭─](fg:line)\
+$os\
+$shell\
+$directory\
+$git_branch\
+$git_status\
+$git_metrics\
+$python\
+$nodejs\
+$rust\
+$golang\
+$java\
+$docker_context\
+$status\
+$cmd_duration\
+$line_break\
+[╰─](fg:line)\
+$character"""
+
+right_format = """
+$memory_usage\
+$time"""
+
+[palettes.last_bus_home]
+base = "#0a1220"
+surface = "#142136"
+raised = "#182740"
+line = "#34496b"
+ink = "#dbe7f8"
+muted = "#8399bd"
+accent = "#8fc4ff"
+cyan = "#86e2ee"
+mauve = "#ff9fb4"
+mint = "#ffd69a"
+amber = "#ffd99b"
+coral = "#ff9fb4"
+
+[palettes.hypr_midnight]
+base = "#0e1419"
+surface = "#18212a"
+raised = "#222e3a"
+line = "#38424c"
+ink = "#d6dbe3"
+muted = "#8b98a8"
+accent = "#a8cfff"
+cyan = "#6ce5e8"
+mauve = "#c39eff"
+mint = "#7ee2b8"
+amber = "#f9d68a"
+coral = "#ff9aa7"
+
+[os]
+disabled = false
+format = '[ $symbol ](bg:accent fg:base bold) '
+
+[os.symbols]
+Windows = "win"
+Arch = "arch"
+Ubuntu = "ubuntu"
+Linux = "linux"
+
+[shell]
+disabled = false
+powershell_indicator = "› pwsh"
+bash_indicator = "› bash"
+cmd_indicator = "› cmd"
+unknown_indicator = "› sh"
+style = "bg:surface fg:accent bold"
+format = '[ $indicator ]($style) '
+
+[directory]
+style = "bg:raised fg:ink bold"
+read_only = " [ro]"
+read_only_style = "bg:raised fg:coral"
+truncation_length = 3
+truncation_symbol = "…/"
+home_symbol = "~"
+format = '[ ◆ $path ]($style)[$read_only]($read_only_style) '
+
+[git_branch]
+symbol = "git:"
+style = "bg:surface fg:mauve bold"
+format = '[ $symbol$branch ]($style) '
+
+[git_status]
+style = "bg:surface fg:cyan bold"
+conflicted = " =$count"
+ahead = " ↑$count"
+behind = " ↓$count"
+diverged = " ↕↑$ahead_count↓$behind_count"
+untracked = " ?$count"
+stashed = " *$count"
+modified = " !$count"
+staged = " +$count"
+renamed = " »$count"
+deleted = " ×$count"
+format = '([ $all_status$ahead_behind ]($style) )'
+
+[git_metrics]
+disabled = false
+added_style = "bg:surface fg:mint bold"
+deleted_style = "bg:surface fg:coral bold"
+format = '([ +$added]($added_style)[/](bg:surface fg:muted)[-$deleted ]($deleted_style) )'
+
+[python]
+symbol = "py"
+style = "bg:surface fg:amber bold"
+format = '[ ${symbol} ${pyenv_prefix}(${version} )(\($virtualenv\) )]($style) '
+
+[nodejs]
+symbol = "node"
+style = "bg:surface fg:mint bold"
+format = '[ $symbol $version ]($style) '
+
+[rust]
+symbol = "rs"
+style = "bg:surface fg:coral bold"
+format = '[ $symbol $version ]($style) '
+
+[golang]
+symbol = "go"
+style = "bg:surface fg:cyan bold"
+format = '[ $symbol $version ]($style) '
+
+[java]
+symbol = "java"
+style = "bg:surface fg:amber bold"
+format = '[ $symbol $version ]($style) '
+
+[docker_context]
+symbol = "docker"
+style = "bg:surface fg:accent bold"
+format = '[ $symbol $context ]($style) '
+
+[status]
+disabled = false
+symbol = "err"
+style = "bg:surface fg:coral bold"
+format = '[ $symbol $status ]($style) '
+
+[cmd_duration]
+min_time = 1000
+style = "bg:surface fg:amber bold"
+format = '[ $duration ]($style) '
+
+[memory_usage]
+disabled = false
+threshold = 70
+symbol = "ram"
+style = "bg:surface fg:mauve bold"
+format = '[ $symbol $ram_pct ]($style) '
+
+[time]
+disabled = false
+time_format = "%H:%M"
+style = "bg:surface fg:accent bold"
+format = '[ $time ]($style)'
+
+[character]
+success_symbol = "[❯](fg:accent bold)"
+error_symbol = "[❯](fg:coral bold)"
+vimcmd_symbol = "[❮](fg:mauve bold)"
+vimcmd_replace_one_symbol = "[❮](fg:amber bold)"
+vimcmd_replace_symbol = "[❮](fg:amber bold)"
+vimcmd_visual_symbol = "[❮](fg:cyan bold)"

@@ -1,0 +1,18 @@
+# Last Bus Home
+gui:
+  nerdFontsVersion: "3"
+  border: rounded
+  showRandomTip: false
+  showCommandLog: false
+  sidePanelWidth: 0.42
+  theme:
+    authorColors: { "*": "#ff9fb4" }
+    activeBorderColor: ["#8fc4ff", bold]
+    inactiveBorderColor: ["#34496b"]
+    searchingActiveBorderColor: ["#ffd99b", bold]
+    optionsTextColor: ["#8fc4ff"]
+    selectedLineBgColor: ["#182740"]
+    cherryPickedCommitFgColor: ["#8fc4ff"]
+    cherryPickedCommitBgColor: ["#34496b"]
+    unstagedChangesColor: ["#ff9fb4"]
+    defaultFgColor: ["#dbe7f8"]

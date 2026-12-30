@@ -1,0 +1,92 @@
+{
+  "scheme": {
+    "name": "Last Bus Home",
+    "background": "#0A1220",
+    "black": "#182740",
+    "blue": "#8FC4FF",
+    "brightBlack": "#5C7194",
+    "brightBlue": "#ABD3FF",
+    "brightCyan": "#A4E9F2",
+    "brightGreen": "#ABE5D0",
+    "brightPurple": "#D5C5E3",
+    "brightRed": "#FFB7C7",
+    "brightWhite": "#EDF3FC",
+    "brightYellow": "#FFE2B4",
+    "cursorColor": "#8FC4FF",
+    "cyan": "#86E2EE",
+    "foreground": "#DBE7F8",
+    "green": "#8FDCC0",
+    "purple": "#C7B2DA",
+    "red": "#FF9FB4",
+    "selectionBackground": "#34496B",
+    "white": "#BCCCE3",
+    "yellow": "#FFD99B"
+  },
+  "theme": {
+    "name": "Last Bus Home",
+    "tab": {
+      "background": "#182740FF",
+      "iconStyle": "default",
+      "showCloseButton": "hover",
+      "unfocusedBackground": "#0A122000"
+    },
+    "tabRow": {
+      "background": "#0A122000",
+      "unfocusedBackground": "#0A122000"
+    },
+    "window": {
+      "applicationTheme": "dark",
+      "experimental.rainbowFrame": false,
+      "frame": null,
+      "unfocusedFrame": null,
+      "useMica": false
+    }
+  },
+  "profile": {
+    "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+    "name": "PowerShell",
+    "source": "Windows.Terminal.PowershellCore",
+    "colorScheme": "Last Bus Home",
+    "cursorShape": "bar",
+    "opacity": 74,
+    "useAcrylic": false,
+    "padding": "18, 18, 16, 16",
+    "scrollbarState": "hidden",
+    "font": {
+      "face": "Maple Mono NF",
+      "size": 11,
+      "features": {
+        "calt": 1,
+        "liga": 1
+      }
+    }
+  },
+  "actions": [
+    { "id": "User.HyprSplitRight", "command": { "action": "splitPane", "split": "right" } },
+    { "id": "User.HyprSplitDown", "command": { "action": "splitPane", "split": "down" } },
+    { "id": "User.HyprClosePane", "command": "closePane" },
+    { "id": "User.HyprFocusLeft", "command": { "action": "moveFocus", "direction": "left" } },
+    { "id": "User.HyprFocusDown", "command": { "action": "moveFocus", "direction": "down" } },
+    { "id": "User.HyprFocusUp", "command": { "action": "moveFocus", "direction": "up" } },
+    { "id": "User.HyprFocusRight", "command": { "action": "moveFocus", "direction": "right" } },
+    { "id": "User.HyprResizeLeft", "command": { "action": "resizePane", "direction": "left" } },
+    { "id": "User.HyprResizeDown", "command": { "action": "resizePane", "direction": "down" } },
+    { "id": "User.HyprResizeUp", "command": { "action": "resizePane", "direction": "up" } },
+    { "id": "User.HyprResizeRight", "command": { "action": "resizePane", "direction": "right" } },
+    { "id": "User.HyprToggleFocus", "command": "toggleFocusMode" }
+  ],
+  "keybindings": [
+    { "id": "User.HyprSplitRight", "keys": "ctrl+alt+v" },
+    { "id": "User.HyprSplitDown", "keys": "ctrl+alt+s" },
+    { "id": "User.HyprClosePane", "keys": "ctrl+alt+w" },
+    { "id": "User.HyprFocusLeft", "keys": "ctrl+alt+h" },
+    { "id": "User.HyprFocusDown", "keys": "ctrl+alt+j" },
+    { "id": "User.HyprFocusUp", "keys": "ctrl+alt+k" },
+    { "id": "User.HyprFocusRight", "keys": "ctrl+alt+l" },
+    { "id": "User.HyprResizeLeft", "keys": "ctrl+alt+shift+h" },
+    { "id": "User.HyprResizeDown", "keys": "ctrl+alt+shift+j" },
+    { "id": "User.HyprResizeUp", "keys": "ctrl+alt+shift+k" },
+    { "id": "User.HyprResizeRight", "keys": "ctrl+alt+shift+l" },
+    { "id": "User.HyprToggleFocus", "keys": "ctrl+alt+b" }
+  ]
+}

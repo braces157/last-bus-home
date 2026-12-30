@@ -1,0 +1,11 @@
+# Last Bus Home
+[mgr]
+ratio = [0, 3, 5]
+linemode = "size"
+sort_by = "natural"
+
+[preview]
+max_width = 1600
+max_height = 1600
+image_quality = 90
+image_filter = "lanczos3"
