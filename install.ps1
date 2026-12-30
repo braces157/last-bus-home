@@ -430,7 +430,7 @@ public static class LbhFontApi {
         Write-Host ""
         Write-Host "Done! Close and reopen Windows Terminal to see the Last Bus Home setup." -ForegroundColor Green
         if ($WithDesktop) {
-            Write-Host "Press Alt+Shift+O to reload MotionWM." -ForegroundColor Cyan
+            Write-Host "Restart MotionWM once to activate [bar_compat] workspace sync (use Alt+Shift+O for other config reloads)." -ForegroundColor Cyan
         }
         Write-Host "Type 'hypr-help' inside PowerShell 7 for pane shortcuts and commands." -ForegroundColor DarkGray
     }
